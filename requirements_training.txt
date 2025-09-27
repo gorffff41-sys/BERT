@@ -1,0 +1,32 @@
+# Car NER System Training Requirements
+# Основные зависимости для обучения
+
+# PyTorch и CUDA поддержка
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Transformers и токенизация
+transformers>=4.45.2
+tokenizers>=0.20.3
+accelerate>=1.1.1
+
+# Научные вычисления
+numpy>=2.1.0
+scikit-learn>=1.3.0
+
+# Обработка текста
+pymorphy2>=0.9.1
+transliterate>=1.10.2
+
+# Оценка качества
+seqeval>=1.2.2
+
+# Утилиты
+tqdm>=4.65.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Дополнительные утилиты
+pandas>=2.0.0
+requests>=2.31.0
